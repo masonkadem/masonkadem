@@ -1,22 +1,11 @@
-### Hi, I'm Mason 👋 https://linktr.ee/masonkadem
+Hi, I'm Mason. I'm a CS PhD candidate at McMaster working on mechanistic interpretability, auditing clinical models, and physiological signals.
 
-Professional Journey:
+Before this I did an MASc in Biomedical Engineering at McMaster and an MSc in Neuroscience at Western. I also taught CS and ML at Mohawk and Fanshawe and wrote [Pearls and Perils of Machine Learning](https://leanpub.com/pearlsandperilsofml).
 
-- 🧠 Previously, a CS College Prof and the Head of AI at McMaster's Translational Vascular AI (vascularai.ca), and Founder at Research online (researchonline.ca)
-
-- 🚀 with interests that straddle applied AI, spaceflight, cognition and medicine
-
-- 📚 I’ve taught ML/AI, statistics, physiology, biomedical commercialization, intellectual property law, leadership, computer science, programming, cyber/information security, digital health and design projects in engineering to 1000s of students at multiple universities and colleges.
-
-- 🤝 I'm always happy to collaborate with government, industry and academia.
- 
-- I'm the Author of ['Pearls and Perils of Machine Learning'](https://leanpub.com/pearlsandperilsofml) (used in multiple academic courses) 
-
-📧 I'm easily reached via email.
-
-Academic Journey: 
-
-I am a CIHR PhD Scholar in Computer Science and hold a Master of Applied Science in Biomedical Engineering (Interpretable Machine Learning, Clinical Decision Support; Faculty of Engineering, McMaster University) and a Master of Science in Neuroscience (Signal Processing, Attention; Schulich School of Medicine and Dentistry, Western University). I also earned an Honours Bachelor of Science in Psychology (Human-Computer Interaction, Remote physiological signal aquistion; Brain and Mind Institute, Western University). Beyond my degrees, I have certification in high performance computing (Compute Ontario), university teaching (Western University, and machine learning theory (University of Oxford). I'm also a MITACS accelerate entrepeneur, with featured papers in top-tier journals like IEEE and AAAI.
+Recent preprints:
+- [Cross-Site Transformers Are Robust Heart Rate Estimators](https://arxiv.org/abs/2611.28366)
+- [Interpreting Transformers Through Attention Head Intervention](https://arxiv.org/abs/2601.04398)
 
 
+[Google Scholar](https://scholar.google.ca/citations?user=DFb3ztIAAAAJ&hl=en&oi=ao) / mason.kadem@gmail.com
 
