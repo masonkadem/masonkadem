@@ -1,8 +1,8 @@
-Hi, I'm Mason. I'm a CS PhD candidate at McMaster working on mechanistic interpretability, auditing clinical models, and physiological signals.
+Hi, I'm Mason. I'm a CS PhD candidate at McMaster University (advised by Prof. Rong Zheng) and a CIHR Doctoral Scholar. My work asks how we know when a neural network is right for the right reasons, and how to intervene when it is not, spanning mechanistic interpretability, clinical AI auditing, and physiological signals.
 
-Before this I did an MASc in Biomedical Engineering at McMaster and an MSc in Neuroscience at Western. I also taught CS and ML at Mohawk and Fanshawe and wrote [Pearls and Perils of Machine Learning](https://leanpub.com/pearlsandperilsofml).
+Before this I completed an MASc in Biomedical Engineering at McMaster and an MSc in Neuroscience at Western. I taught CS, AI, and digital health at Mohawk College and McMaster, wrote [Pearls and Perils of Machine Learning (2nd ed.)](https://campusebookstore.com/book/EBook/9740529), and built [Convexa](http://convexa.researchonline.ca/) for teaching convex optimization. I also co-founded [Ro (Research Online)](https://researchonline.ca) for browser-based physiological data collection and clinical AI auditing.
 
-Recent preprints:
+Recent papers:
 - [Cross-Site Transformers Are Robust Heart Rate Estimators](https://arxiv.org/abs/2611.28366)
 - [Interpreting Transformers Through Attention Head Intervention](https://arxiv.org/abs/2601.04398)
 
